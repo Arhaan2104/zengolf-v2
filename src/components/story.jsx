@@ -8,7 +8,7 @@ const FACILITIES = [
   { t: "Artificial Turf Bays",       img: "https://zengolf.in/wp-content/uploads/2025/04/7c277b23-e8c0-4803-8c6f-ffb2ec3a8df3.jpg", span: "fc-4" },
   { t: "Challenge Bays",             img: IMG("Challenge-bays.jpg"),             span: "fc-4" },
   { t: "Practice Bunkers",           img: IMG("Practice-bunkers.jpg"),           span: "fc-4" },
-  { t: "Max Distance — 330 Yards",   stat: true,                                          span: "fc-6" },
+  { t: "Max Distance — 330 Yards",   stat: true, img: "/img/Max-distance-330-yards.jpg", span: "fc-6" },
   { t: "Separate Area for Pros",     img: IMG("Seperate-area-for-pros.jpg"),     span: "fc-3" },
   { t: "Putting & Chipping",         img: IMG("Putting-and-chipping.jpg"),       span: "fc-3" },
 ];
@@ -95,9 +95,9 @@ export function Range() {
           {FACILITIES.map((f, i) => (
             f.stat ? (
               <Reveal key={f.t} className={`fac fac-stat ${f.span}`} delay={String(i % 3)}>
+                <img src={f.img} alt={f.t} loading="lazy" />
                 <span className="num">{String(i + 1).padStart(2, '0')}</span>
                 <div className="fac-stat-in">
-                  <span className="fs-eyebrow">The long game</span>
                   <b>330<i>yd</i></b>
                   <span className="lbl">Maximum fairway distance</span>
                 </div>
