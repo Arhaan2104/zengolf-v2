@@ -96,10 +96,9 @@ export function Range() {
             f.stat ? (
               <Reveal key={f.t} className={`fac fac-stat ${f.span}`} delay={String(i % 3)}>
                 <img src={f.img} alt={f.t} loading="lazy" />
-                <span className="num">{String(i + 1).padStart(2, '0')}</span>
-                <div className="fac-stat-in">
-                  <b>330<i>yd</i></b>
-                  <span className="lbl">Maximum fairway distance</span>
+                <div className="fac-cap">
+                  <span className="num">{String(i + 1).padStart(2, '0')}</span>
+                  <h3>{f.t}</h3>
                 </div>
               </Reveal>
             ) : (
