@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vite
+.gstack/
+
+# local unzip of the original prototype (Zen.zip is tracked instead)
+Zen/
